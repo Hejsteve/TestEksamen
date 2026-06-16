@@ -2,8 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/Jan2024Test.iml" filepath="$PROJECT_DIR$/Jan2024Test.iml" />
       <module fileurl="file://$PROJECT_DIR$/Proeve/Proeve.iml" filepath="$PROJECT_DIR$/Proeve/Proeve.iml" />
-      <module fileurl="file://$PROJECT_DIR$/SemesterTest.iml" filepath="$PROJECT_DIR$/SemesterTest.iml" />
     </modules>
   </component>
 </project>

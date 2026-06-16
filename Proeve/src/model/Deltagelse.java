@@ -3,11 +3,12 @@ package model;
 public class Deltagelse {
     private boolean isTræner;
     private boolean isFremmødt;
-    private Træning træninger;
+    private Træning træning;
 
-    public Deltagelse(boolean isTræner, boolean isFremmødt) {
+    public Deltagelse(boolean isTræner, boolean isFremmødt, Træning træning) {
         this.isTræner = isTræner;
         this.isFremmødt = isFremmødt;
+        this.træning = træning;
     }
 
     public boolean isTræner() {
@@ -19,17 +20,12 @@ public class Deltagelse {
     }
 
     public Træning getTræninger() {
-        return træninger;
+        return træning;
     }
 
-//    public void addTræning(Træning træning) {
-//        if(!træninger.contains(træning)) {
-//            træninger.add(træning);
-//        }
-//    }
-//    public void removeTræning(Træning træning) {
-//        if(træninger.contains(træning)) {
-//            træninger.remove(træning);
-//        }
-//    }
+    public void setTræning(Træning træning) {
+        if (this.træning != træning) {
+            this.træning = træning;
+        }
+    }
 }

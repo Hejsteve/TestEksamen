@@ -6,13 +6,14 @@ public class Træning {
     private LocalDateTime tidspunkt;
     private double antalKm;
     private String rute;
-    private LøbeGruppe løbeGrupper;
+    private LøbeGruppe løbeGruppe;
 
 
-    public Træning(LocalDateTime tidspunkt, double antalKm, String rute) {
+    public Træning(LocalDateTime tidspunkt, double antalKm, String rute, LøbeGruppe løbeGruppe) {
         this.tidspunkt = tidspunkt;
         this.antalKm = antalKm;
         this.rute = rute;
+        this.løbeGruppe = løbeGruppe;
     }
 
     public LocalDateTime getTidspunkt() {
@@ -28,6 +29,7 @@ public class Træning {
     }
 
     public LøbeGruppe getLøbeGruppe() {
-        return løbeGrupper;
+        return løbeGruppe;
     }
+
 }
